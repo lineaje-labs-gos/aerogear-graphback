@@ -1,6 +1,6 @@
 {
   "name": "graphback-monorepository",
-  "version": "1.0.0",
+  "version": "1.1.2-lineaje-01",
   "private": true,
   "description": "Mono repository for Graphback project",
   "main": "index.js",
@@ -93,7 +93,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aerogear/graphback.git"
+    "url": "https://github.com/lineaje-labs-gos/aerogear-graphback"
   },
   "bugs": {
     "url": "https://github.com/aerogear/graphback/issues"
